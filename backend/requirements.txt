@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+requests
+python-multipart
+moviepy
+faster-whisper
+openai
+google-generativeai
+python-dotenv
